@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.22.0, 2026-12-21
 
 - The game moves to come.pastyet.com, with the Chinese title 桑榆非晚; pastyet.com becomes the front page of the site. On the first visit to the new address, a save kept in the browser at pastyet.com or www.pastyet.com is brought over. About links to the author page, Life Matters, the site and the source code.
 - The report no longer says which traveller you are to reach a place. The page only counts visitors to the site, and About, Data and privacy says so, including that the hash used to count a visitor once a day is kept only for that day and the next.
