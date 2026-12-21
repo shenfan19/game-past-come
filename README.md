@@ -36,7 +36,7 @@ In **Workers & Pages**, import the GitHub repository as a Worker using these set
 | Build command | `node tools/build_web.mjs` |
 | Deploy command | `npx wrangler deploy` |
 
-`wrangler.jsonc` sets `dist/` as the static assets directory. After the first deployment succeeds, go to **Settings → Domains & Routes → Add → Custom Domain** in the Worker and enter `www.pastyet.com`. Pushes to `main` then rebuild and deploy the site. [Cloudflare Workers custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
+`wrangler.jsonc` sets `dist/` as the static assets directory. After the first deployment succeeds, go to **Settings → Domains & Routes → Add → Custom Domain** in the Worker and enter `come.pastyet.com`. Pushes to `main` then rebuild and deploy the site. [Cloudflare Workers custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
 
 ## Development tools
 

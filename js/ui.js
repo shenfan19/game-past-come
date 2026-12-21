@@ -1108,7 +1108,7 @@ export function createUI(D, ctx, DEV = false) {
     const appName = ['zh', 'zh-Hant', 'ja', 'ko'].includes(D.lang) ? `${M.app}（${M.chinese_title}）` : M.app;
     const link = (href, label) => `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
     // the first mention of a name on this page links to its page
-    const inline = { 'Life Matters': M.links.lm, 'Care for You': M.links.care, 'Fan Shen': M.links.author, 'Mutopia Project': M.links.music };
+    const inline = { 'Life Matters': M.links.lm, 'Fan Shen': M.links.author, 'Mutopia Project': M.links.music };
     const linked = new Set();
     const para = (x) => {
       let h = esc(x);
