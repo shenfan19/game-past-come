@@ -2,7 +2,7 @@
 meta:
   app: The Past Is Yet to Come
   chinese_title: 桑榆非晚
-  version: 0.22.0
+  version: 0.22.1
   released: '2026-12-21'
   card_authors:
     - AI
@@ -12,8 +12,8 @@ meta:
     lm: https://lifematters.dev
     portal: https://pastyet.com/
     site: https://come.pastyet.com
-    code: https://github.com/shenfan19/past-yet
-    issues: https://github.com/shenfan19/past-yet/issues
+    code: https://github.com/shenfan19/game-past-come
+    issues: https://github.com/shenfan19/game-past-come/issues
     mail: mailto:shenfan19@gmail.com
     music: https://www.mutopiaproject.org
 i18n:
