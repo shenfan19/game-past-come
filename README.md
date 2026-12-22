@@ -30,7 +30,7 @@ In **Workers & Pages**, import the GitHub repository as a Worker using these set
 
 | Setting | Value |
 | --- | --- |
-| Worker name | `past-yet-come` |
+| Worker name | `past-come` |
 | Production branch | `main` |
 | Root directory | Repository root |
 | Build command | `node tools/build_web.mjs` |

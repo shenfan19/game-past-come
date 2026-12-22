@@ -1,6 +1,6 @@
 {
   // Use this Worker name when connecting the repository in Cloudflare Workers Builds.
-  "name": "past-yet-come",
+  "name": "past-come",
   "compatibility_date": "2025-11-01",
   "assets": { "directory": "./dist" }
 }
