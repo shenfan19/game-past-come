@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.22.2, 2026-12-22
+
+- The Chinese title is 白露未晞 again, in the game, About and the READMEs.
+
 ## 0.22.1, 2026-12-21
 
 - The code repository is renamed game-past-come; the source code and issue links in About follow.
