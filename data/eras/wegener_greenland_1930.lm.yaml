@@ -1,5 +1,5 @@
 # Greenland ice sheet, 1930. One era = one model file.
-# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Come extensions
+# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Arrive extensions
 # listed under `extensions`. Every number lives here, the engine in js/ only interprets.
 # Time unit is the day. Day 0 is 20 Oct 1930 00:00, in the weeks before the dark and the cold of the ice sheet close in.
 # Facts marked source: historical are placeholders awaiting a source check, see README.

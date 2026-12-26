@@ -1,4 +1,4 @@
-# The Past Is Yet to Come: design
+# The Past Is Yet to Arrive: design
 
 This document describes how the game works and why it is built the way it is. The numbers quoted here live in `cards/config/` and can be changed there.
 
@@ -198,7 +198,7 @@ For a small story, Auto estimates star outcomes using the dispatch seed. It cons
 
 ## Languages, sound and sharing
 
-- The Past Is Yet to Come is the title shown in the game, browser tab, share image and copied share text across all languages. The subtitle 白露未晞 appears in About and the README guides for Simplified Chinese, Traditional Chinese, Japanese and Korean. Project links use their English names.
+- The Past Is Yet to Arrive is the title shown in the game, browser tab, share image and copied share text across all languages. The subtitle 白露未晞 appears in About and the README guides for Simplified Chinese, Traditional Chinese, Japanese and Korean. Project links use their English names.
 - English is the fallback and must be complete. Simplified Chinese is the second language. Any missing key reads English. `node tools/check_i18n.mjs` checks the files against English.
 - The music is a few piano pieces played by a small Web Audio synthesiser from MIDI files, and the sound effects are tones the page makes itself. There is no sampled audio.
 - A trip can be shared from its report. The card opens in a pop-up, not on a page of its own, and closes with a click beside it, the cross or Escape. It tells the story of the trip under the echo. A story with prose quotes a short excerpt of the paragraph of its first won point in the order of `excerpts`; a trip that was not admitted, fell out of sync, was recalled or was evacuated has no excerpt. Otherwise the card takes a few lines from the record: the lines that won a star, the lines written for this employee, the scene and the history around them, each cut to its first sentence, at most `share.record_lines`, in time order. The fiction note stays at the foot. It draws no curves. A simulated place shows its two curves against the mainline, a small story shows its sync points, and there is no table of numbers on it. It has the address and a QR code, as a picture to save or copy.
@@ -210,7 +210,7 @@ For a small story, Auto estimates star outcomes using the dispatch seed. It cons
 - `node tools/check_logic.mjs` audits traits, employees, scenes and items: every point kind has a trait that gives it and one that costs it, every scene can be three starred by someone on the roster, and no requirement is gated by equipment the text does not name.
 - `node tools/check_i18n.mjs` and `node tools/check_boundary.mjs` check the languages and the engine boundary.
 - `node tools/build_data.mjs` fails on incomplete story prose: an opening, a paragraph for every point, the endings the scene can reach, excerpts quoted from every variant of their paragraph, and, in every other language that has it, the same fields and keys as the Chinese, which is written first. A story with Chinese prose must also have it in English and in every language that carries its card. `node tools/check_logic.mjs` checks the person tags that key its variants, and `node tools/story_probe.mjs <id>` prints the paragraphs, the ending and the excerpt each employee gets.
-- `node tools/story_review_save.mjs [eventId,eventId]` drives the real page in `?devtools`. It sends V, King, a reader for each written variant and one trip that misses the first point of `outcomes` to every story with story prose, brings them home and writes `temp_story_review/past-yet-come-save.json` to import from Settings in `?devtools`.
+- `node tools/story_review_save.mjs [eventId,eventId]` drives the real page in `?devtools`. It sends V, King, a reader for each written variant and one trip that misses the first point of `outcomes` to every story with story prose, brings them home and writes `temp_story_review/past-yet-arrive-save.json` to import from Settings in `?devtools`.
 - `node tools/ui_check.mjs` drives the page with Playwright through dispatching, shopping, antiques, auto mode, the map, the axis, themes, languages and the settings page.
 - `node tools/headless.mjs` runs the simulation without a browser and compares kits and staff from the same seeds.
 

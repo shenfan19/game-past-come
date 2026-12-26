@@ -1,5 +1,5 @@
 # Balaklava, 1855. One era = one model file.
-# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Come extensions
+# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Arrive extensions
 # listed under `extensions`. Every number lives here, the engine in js/ only interprets.
 # Time unit is the day. Day 0 is 12 Jun 1855 00:00, six days before the events described in chapter XVI of Seacole’s memoir.
 # Facts marked source: historical are placeholders awaiting a source check, see README.

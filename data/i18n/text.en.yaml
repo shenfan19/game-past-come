@@ -285,7 +285,7 @@ ui:
       title: Early version
       project: This game grew out of a research project and helps us develop its simulation engine. You can play without knowing anything about the research.
       changes: As we add features, the rules and what items or actions do may change. We’ll try to carry your progress forward, but a major update may make an older save unusable.
-    title: About The Past Is Yet to Come
+    title: About The Past Is Yet to Arrive
     version_line: '{v}, released {date}'
     dedication: The first version was completed on 19 November 2026. The story opens at the bronze statue of Dr Sun Yat-sen at Sun Yat-sen University in tribute to the 160th anniversary of his birth.
     links:
@@ -644,7 +644,7 @@ ui:
     drag_hint: Scroll to zoom, drag to pan.
     pick_event: Click a place, then pick its point in time.
     n_events: events
-  title: The Past Is Yet to Come
+  title: The Past Is Yet to Arrive
   nav:
     back: Back
     forward: Forward

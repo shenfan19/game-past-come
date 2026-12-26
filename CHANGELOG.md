@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.23.0, 2026-12-26
+
+- The English title is now The Past Is Yet to Arrive, in the game, About, the share image and the READMEs. The Chinese title stays 白露未晞.
+- The game moves to arrive.pastyet.com. come.pastyet.com sends visitors on, and a save kept in the browser there, or at pastyet.com, is brought over on the first visit. The code repository is renamed game-past-arrive.
+
 ## 0.22.2, 2026-12-22
 
 - The Chinese title is 白露未晞 again, in the game, About and the READMEs.

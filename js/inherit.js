@@ -14,6 +14,7 @@
     if (!test) return;
     from = test.split(',');
   } else if (location.protocol !== 'https:') return;
+  from = from.filter(function (o) { return o !== location.origin; });
   if (!from.length) return;
 
   window.stop();
@@ -77,7 +78,9 @@
   (async function () {
     var got = [];
     for (var i = 0; i < from.length; i++) got.push(await ask(from[i]));
-    var best = got.filter(Boolean).sort(function (a, b) { return size(b) - size(a); })[0];
+    // An address that took over an older save itself holds the newer one, so it goes before the others; then the largest.
+    function rank(d) { return size(d) && d.local[DONE] ? 1 : 0; }
+    var best = got.filter(Boolean).sort(function (a, b) { return rank(b) - rank(a) || size(b) - size(a); })[0];
     try {
       if (best && size(best)) {
         for (var k in best.local) if (k !== DONE) localStorage.setItem(k, best.local[k]);

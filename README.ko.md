@@ -1,4 +1,4 @@
-# The Past Is Yet to Come（白露未晞）
+# The Past Is Yet to Arrive（白露未晞）
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -6,7 +6,7 @@
 
 ## 플레이
 
-[브라우저에서 플레이](https://come.pastyet.com/?lang=ko). Windows에서는 Python 3을 설치하고 저장소의 run_game.cmd를 실행한 뒤 [로컬 게임](http://127.0.0.1:8778/index.html?lang=ko)을 열 수 있습니다.
+[브라우저에서 플레이](https://arrive.pastyet.com/?lang=ko). Windows에서는 Python 3을 설치하고 저장소의 run_game.cmd를 실행한 뒤 [로컬 게임](http://127.0.0.1:8778/index.html?lang=ko)을 열 수 있습니다.
 
 ## 관련 문서
 

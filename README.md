@@ -1,4 +1,4 @@
-# The Past Is Yet to Come
+# The Past Is Yet to Arrive
 
 [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -20,7 +20,7 @@ run_game.cmd
 
 Leave that window running and open [the game in your browser](http://127.0.0.1:8778/index.html). The script starts a local server with caching disabled, so reloading picks up changes to the code and data. You don't need to build anything to run the checked-out game.
 
-Use **Settings → Data** to transfer a save between browsers or addresses. Large saves are stored in IndexedDB and export as `past-yet-come-save.json.gz` in browsers that support gzip streams. The import picker accepts that file and earlier JSON saves.
+Use **Settings → Data** to transfer a save between browsers or addresses. Large saves are stored in IndexedDB and export as `past-yet-arrive-save.json.gz` in browsers that support gzip streams. The import picker accepts that file and earlier JSON saves.
 
 ## Deploy to Cloudflare
 
@@ -36,7 +36,7 @@ In **Workers & Pages**, import the GitHub repository as a Worker using these set
 | Build command | `node tools/build_web.mjs` |
 | Deploy command | `npx wrangler deploy` |
 
-`wrangler.jsonc` sets `dist/` as the static assets directory. After the first deployment succeeds, go to **Settings → Domains & Routes → Add → Custom Domain** in the Worker and enter `come.pastyet.com`. Pushes to `main` then rebuild and deploy the site. [Cloudflare Workers custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
+`wrangler.jsonc` sets `dist/` as the static assets directory. After the first deployment succeeds, go to **Settings → Domains & Routes → Add → Custom Domain** in the Worker and enter `arrive.pastyet.com`. Pushes to `main` then rebuild and deploy the site. [Cloudflare Workers custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
 
 ## Development tools
 

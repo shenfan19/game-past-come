@@ -1,6 +1,6 @@
 # Template: a founding. Several scattered things have to become one institution by an opening day.
 # A model of a person names this file with `template: founding` and is laid over it key by key, so the person file holds only its own dates, stars, identities and numbers.
-# Format: LM 1.0 blocks plus the The Past Is Yet to Come extensions listed under `extensions`. Every number lives here or in the person file, the engine in js/ only interprets.
+# Format: LM 1.0 blocks plus the The Past Is Yet to Arrive extensions listed under `extensions`. Every number lives here or in the person file, the engine in js/ only interprets.
 # Time unit is the historical day. What wears on the traveller at the pace of the office is written with office_step.
 
 metadata:

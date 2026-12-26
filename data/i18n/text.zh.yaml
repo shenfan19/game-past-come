@@ -285,7 +285,7 @@ ui:
       title: 关于早期版本
       project: 这个游戏源于一个研究项目，也帮助我们开发模拟引擎。不用了解研究内容，也可以直接玩。
       changes: 随着功能增加，游戏规则、道具效果和操作结果都可能变化。我们会尽量保留你的进度，但遇到较大的更新，旧存档可能无法继续使用。
-    title: 关于 The Past Is Yet to Come（白露未晞）
+    title: 关于 The Past Is Yet to Arrive（白露未晞）
     version_line: '{v}，发布于 {date}'
     dedication: 首版完成于 2026 年 11 月 19 日。故事从中山大学的孙中山先生铜像前展开，谨以此纪念先生诞辰 160 周年。
     links:
@@ -644,7 +644,7 @@ ui:
     drag_hint: 滚轮缩放，拖动平移。
     pick_event: 点一个地点，再选它的时间点。
     n_events: 个事件
-  title: The Past Is Yet to Come
+  title: The Past Is Yet to Arrive
   panels:
     roster: 员工
     items: 物品

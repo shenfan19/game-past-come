@@ -1,5 +1,5 @@
 # Galapagos, 1835. One era = one model file.
-# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Come extensions
+# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Arrive extensions
 # listed under `extensions`. Every number lives here, the engine in js/ only interprets.
 # Time unit is the day. Day 0 is 15 Sep 1835 00:00, the day the ship reaches the islands.
 # Facts marked source: historical are placeholders awaiting a source check, see README.

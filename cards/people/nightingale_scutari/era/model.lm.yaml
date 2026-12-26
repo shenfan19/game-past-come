@@ -1,5 +1,5 @@
 # Barrack Hospital, Scutari, 1855. One era = one model file.
-# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Come extensions
+# Format: LM 1.0 blocks (metadata, variables, equations, simulation, optimization) plus the The Past Is Yet to Arrive extensions
 # listed under `extensions`. Every number lives here, the engine in js/ only interprets.
 # Time unit is the day. Day 0 is 20 Feb 1855 00:00, in the worst weeks of the winter. The Sanitary Commission arrives in early March.
 # Facts marked source: historical are placeholders awaiting a source check, see README.

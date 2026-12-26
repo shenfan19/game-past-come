@@ -1,4 +1,4 @@
-# The Past Is Yet to Come（白露未晞）
+# The Past Is Yet to Arrive（白露未晞）
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -6,7 +6,7 @@
 
 ## 游玩
 
-[在浏览器游玩](https://come.pastyet.com/?lang=zh)。在 Windows 上，安装 Node.js 后运行仓库中的 `run_past-yet.cmd`，会自动打开 [本地游戏](http://127.0.0.1:8778/index.html?lang=zh)。
+[在浏览器游玩](https://arrive.pastyet.com/?lang=zh)。在 Windows 上，安装 Node.js 后运行仓库中的 `run_past-yet.cmd`，会自动打开 [本地游戏](http://127.0.0.1:8778/index.html?lang=zh)。
 
 ## 文档
 

@@ -1,6 +1,6 @@
 # Save format
 
-This page describes how The Past Is Yet to Come keeps a game: what a save holds, how it is read, and how it grows without breaking older saves.
+This page describes how The Past Is Yet to Arrive keeps a game: what a save holds, how it is read, and how it grows without breaking older saves.
 
 The game currently writes flat saves with `version: 13`. The envelope and split files described below are a proposed format. Loading an older flat save backs up the raw save under `<key>_backup_v<version>`, fills missing fields and adds any new employees. If a save still cannot be read, the game keeps a backup under `<key>_backup_unread` before starting a new game.
 

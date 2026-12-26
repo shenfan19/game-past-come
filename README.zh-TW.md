@@ -1,4 +1,4 @@
-# The Past Is Yet to Come（白露未晞）
+# The Past Is Yet to Arrive（白露未晞）
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
@@ -6,7 +6,7 @@
 
 ## 遊玩
 
-[在瀏覽器遊玩](https://come.pastyet.com/?lang=zh-Hant)。在 Windows 上，也可以安裝 Python 3 後執行儲存庫中的 `run_game.cmd`，再開啟[本機遊戲](http://127.0.0.1:8778/index.html?lang=zh-Hant)。
+[在瀏覽器遊玩](https://arrive.pastyet.com/?lang=zh-Hant)。在 Windows 上，也可以安裝 Python 3 後執行儲存庫中的 `run_game.cmd`，再開啟[本機遊戲](http://127.0.0.1:8778/index.html?lang=zh-Hant)。
 
 ## 文件
 

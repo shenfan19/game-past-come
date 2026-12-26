@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it using the metadata below.
-title: The Past Is Yet to Come
+title: The Past Is Yet to Arrive
 type: software
 authors:
   - family-names: Shen
     given-names: Fan
 license: MIT
-repository-code: https://github.com/shenfan19/game-past-come
-url: https://come.pastyet.com/
+repository-code: https://github.com/shenfan19/game-past-arrive
+url: https://arrive.pastyet.com/
